@@ -592,6 +592,8 @@ def cli():
 
     from . import load_model
 
+import utils.transport
+import utils.session
     model = load_model(model_name, device=device, download_root=model_dir)
 
     writer = get_writer(output_format, output_dir)
